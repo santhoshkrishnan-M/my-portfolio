@@ -833,7 +833,7 @@ main > :not(.page-bg) {
 
 .footer {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 1rem;
   margin-top: 7rem;

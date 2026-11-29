@@ -496,7 +496,6 @@ function Contact() {
 
       <footer className="footer mono">
         <span>© {new Date().getFullYear()} {profile.fullName}</span>
-        <span>Built with React + React Bits</span>
       </footer>
     </section>
   );
